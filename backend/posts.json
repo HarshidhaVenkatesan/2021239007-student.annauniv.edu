@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to Our Chat App",
+    "content": "This is the first post in our chat application. We're excited to have you here!",
+    "author": "Admin",
+    "timestamp": "2023-10-16T10:00:00.000Z",
+    "createdAt": "2023-10-16T10:00:00.000Z",
+    "updatedAt": "2023-10-16T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "New Features Coming Soon",
+    "content": "We're working on some amazing new features for the chat app. Stay tuned for updates!",
+    "author": "Developer Team",
+    "timestamp": "2023-10-16T11:30:00.000Z",
+    "createdAt": "2023-10-16T11:30:00.000Z",
+    "updatedAt": "2023-10-16T11:30:00.000Z"
+  },
+  {
+    "id": "0a0b2874-2d1d-4456-8398-0146f794eaf6",
+    "title": "New Message",
+    "content": "Hii",
+    "author": "You",
+    "timestamp": "2025-10-16T08:15:11.804Z",
+    "createdAt": "2025-10-16T08:15:11.804Z",
+    "updatedAt": "2025-10-16T08:15:11.804Z"
+  },
+  {
+    "id": "915bf236-50f1-41c8-93f0-15e2a46043b9",
+    "title": "New Message",
+    "content": "hii",
+    "author": "You",
+    "timestamp": "2025-10-16T08:15:19.029Z",
+    "createdAt": "2025-10-16T08:15:19.029Z",
+    "updatedAt": "2025-10-16T08:15:19.029Z"
+  },
+  {
+    "id": "d100ef9d-9fb6-48dd-ba3f-3249ce57ec5e",
+    "title": "New Message",
+    "content": "hello",
+    "author": "You",
+    "timestamp": "2025-10-16T08:15:26.072Z",
+    "createdAt": "2025-10-16T08:15:26.072Z",
+    "updatedAt": "2025-10-16T08:15:26.072Z"
+  },
+  {
+    "id": "6f585898-ae81-4797-9b1a-f396bc995b7d",
+    "title": "Test Post",
+    "content": "This is a test post",
+    "author": "Tester",
+    "timestamp": "2025-10-16T08:17:01.788Z",
+    "createdAt": "2025-10-16T08:17:01.788Z",
+    "updatedAt": "2025-10-16T08:17:01.788Z"
+  },
+  {
+    "id": "d121924d-aac3-41b6-a0ce-277724a8223f",
+    "title": "New Message",
+    "content": "how are you",
+    "author": "You",
+    "timestamp": "2025-10-16T08:23:20.180Z",
+    "createdAt": "2025-10-16T08:23:20.180Z",
+    "updatedAt": "2025-10-16T08:23:20.180Z"
+  },
+  {
+    "id": "91fd5ad6-75e7-4839-9e91-dec3160b3553",
+    "title": "New Message",
+    "content": "where are you",
+    "author": "You",
+    "timestamp": "2025-10-16T08:27:15.669Z",
+    "createdAt": "2025-10-16T08:27:15.669Z",
+    "updatedAt": "2025-10-16T08:27:15.669Z"
+  }
+]

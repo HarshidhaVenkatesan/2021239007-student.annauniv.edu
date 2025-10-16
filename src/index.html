@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="app">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <header class="sidebar-header">
+                <img src="../CHAT/Assets/logo.png" alt="Logo" class="logo" id="logo">
+                <div class="search-bar">
+                    <img src="../CHAT/Assets/search.png" alt="Search" class="search-icon">
+                    <input type="text" placeholder="Search chats..." id="search-input">
+                </div>
+                <button class="menu-btn" id="menu-btn">
+                    <img src="../CHAT/Assets/menu.png" alt="Menu" class="menu-icon">
+                </button>
+            </header>
+            <div class="chats-list" id="chats-list">
+                <!-- Chat items will be dynamically loaded here -->
+            </div>
+            <footer class="sidebar-footer">
+                <div class="user-profile">
+                    <img src="../CHAT/Assets/avatar1.jpeg" alt="Profile" class="profile-avatar" id="profile-avatar">
+                    <div class="profile-info">
+                        <div class="profile-name" id="profile-name">John Doe</div>
+                        <div class="profile-status" id="profile-status">Online</div>
+                    </div>
+                </div>
+                <div class="sidebar-actions">
+                    <button class="theme-btn" id="theme-btn">
+                        <img src="../CHAT/Assets/theme.png" alt="Theme" class="theme-icon">
+                    </button>
+                    <button class="logout-btn" id="logout-btn">
+                        <img src="../CHAT/Assets/logout.png" alt="Logout" class="logout-icon">
+                    </button>
+                </div>
+            </footer>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main" id="chat-main">
+            <header class="chat-header" id="chat-header">
+                <img src="" alt="Avatar" class="avatar" id="contact-avatar">
+                <div class="contact-info">
+                    <h2 class="name" id="contact-name">Select a chat</h2>
+                    <span class="status" id="contact-status"></span>
+                </div>
+                <div class="chat-actions">
+                    <button class="action-btn" id="video-btn">
+                        <img src="../CHAT/Assets/video.png" alt="Video" class="action-icon">
+                    </button>
+                    <button class="action-btn" id="call-btn">
+                        <img src="../CHAT/Assets/call.png" alt="Call" class="action-icon">
+                    </button>
+                    <button class="action-btn" id="more-btn">
+                        <img src="../CHAT/Assets/more.png" alt="More" class="action-icon">
+                    </button>
+                </div>
+            </header>
+            <div class="messages" id="messages">
+                <!-- Messages will be dynamically loaded here -->
+            </div>
+            <div class="input-area" id="input-area">
+                <button class="attach-btn" id="attach-btn">
+                    <img src="../CHAT/Assets/plus-fill.png" alt="Attach" class="attach-icon">
+                </button>
+                <input type="text" placeholder="Type a message..." class="message-input" id="message-input">
+                <button class="emoji-btn" id="emoji-btn">
+                    <img src="../CHAT/Assets/emoji.png" alt="Emoji" class="emoji-icon">
+                </button>
+                <button class="record-btn" id="record-btn">
+                    <img src="../CHAT/Assets/record.png" alt="Record" class="record-icon">
+                </button>
+                <button class="send-btn" id="send-btn">
+                    <img src="../CHAT/Assets/send.png" alt="Send" class="send-icon">
+                </button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to Our Chat App",
+    "author": "Admin",
+    "timestamp": "2023-10-16T10:00:00.000Z",
+    "messages": [
+      {
+        "id": "msg1",
+        "content": "This is the first post in our chat application. We're excited to have you here!",
+        "author": "Admin",
+        "timestamp": "2023-10-16T10:00:00.000Z",
+        "type": "received"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "New Features Coming Soon",
+    "author": "Developer Team",
+    "timestamp": "2023-10-16T11:30:00.000Z",
+    "messages": [
+      {
+        "id": "msg2",
+        "content": "We're working on some amazing new features for the chat app. Stay tuned for updates!",
+        "author": "Developer Team",
+        "timestamp": "2023-10-16T11:30:00.000Z",
+        "type": "received"
+      }
+    ]
+  }
+]
